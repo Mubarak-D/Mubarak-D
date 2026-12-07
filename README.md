@@ -10,7 +10,7 @@ I build the product, then I launch the business around it.
 - [christinajewellers.com](https://christinajewellers.com): Shopify store for a jewellery brand
 - [foodcabingalle.com](https://foodcabingalle.com): site for a Galle restaurant
 
-## Pinned projects
+## Projects
 
 - [Expense-Tracker](https://github.com/Mubarak-D/Expense-Tracker): Flutter app, Node API and a FastAPI ML service that categorises expenses
 - [Bored](https://github.com/Mubarak-D/Bored): games and mind tricks for when you are bored. Play at [mubarak-d.github.io](https://mubarak-d.github.io)
